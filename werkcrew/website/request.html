@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Klarwerk — renovation and skilled-trade coordination in Berlin & Brandenburg.">
+  <title>Request a Job — Klarwerk Berlin</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav">
+    <a class="brand" href="index.html" aria-label="Klarwerk Berlin home">
+      <span class="brand-mark">K</span><span>Klarwerk Berlin</span>
+    </a>
+    <button class="menu-btn" aria-label="Open navigation">☰</button>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="services.html">Services & Pricing</a>
+      <a href="team.html">Our Team</a>
+      <a href="projects.html">Projects</a>
+      <a href="request.html">Request a Job</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <a class="btn primary desktop-cta" href="request.html">Request a Job</a>
+  </div>
+</header>
+
+
+<main>
+  <section class="page-hero compact request-page-hero">
+    <div class="container"><div class="breadcrumb">Home / Request a Job</div><span class="eyebrow">Customer intake</span><h1>Request a Job</h1><p class="lead">Tell us what you need. If any measurements or site details need checking, we can confirm them later.</p></div>
+  </section>
+  <section class="section compact">
+    <div class="container form-shell">
+      <nav class="stepper stepper-clickable" aria-label="Request form steps">
+        <button type="button" class="step-tab" data-step-jump="0"><span>1</span><strong>Details</strong></button>
+        <button type="button" class="step-tab" data-step-jump="1"><span>2</span><strong>Work</strong></button>
+        <button type="button" class="step-tab" data-step-jump="2"><span>3</span><strong>Timing</strong></button>
+        <button type="button" class="step-tab" data-step-jump="3"><span>4</span><strong>Site info</strong></button>
+        <button type="button" class="step-tab" data-step-jump="4"><span>5</span><strong>Review</strong></button>
+      </nav>
+      <div class="form-preview-note">Jump to any step to preview the form. Required fields are checked only when you submit the request.</div>
+
+      <form id="job-form" class="form-card" novalidate>
+        <section class="form-section">
+          <span class="eyebrow">Step 1</span><h2>Your details</h2>
+          <div class="form-grid">
+            <div class="field"><label>Full name *</label><input name="full_name" required autocomplete="name"></div>
+            <div class="field"><label>Phone *</label><input name="phone" required autocomplete="tel"></div>
+            <div class="field"><label>Email</label><input name="email" type="email" autocomplete="email"></div>
+            <div class="field"><label>Preferred contact *</label><select name="preferred_contact_channel" required><option value="PHONE">Phone</option><option value="EMAIL">Email</option></select></div>
+            <div class="field"><label>Street / address *</label><input name="address" required autocomplete="street-address"></div>
+            <div class="field"><label>Postal code *</label><input name="postal_code" required autocomplete="postal-code"></div>
+            <div class="field"><label>City *</label><input name="city" required autocomplete="address-level2"></div>
+          </div>
+          <div class="form-nav"><span></span><button type="button" class="btn dark" data-next>Next →</button></div>
+        </section>
+
+        <section class="form-section">
+          <span class="eyebrow">Step 2</span><h2>What work do you need?</h2>
+          <p class="muted">Select one or more services. You can add quantities if you know them — they are optional.</p>
+          <div id="service-options"></div>
+          <div id="quantity-area" class="form-grid" style="margin-top:18px"></div>
+          <div class="field full" style="margin-top:18px"><label>Describe the job *</label><textarea name="description" required placeholder="Example: Renovate a small bathroom, remove old wall tiles, waterproof wet area and retile."></textarea></div>
+          <div id="estimate-box" class="estimate-box" style="display:none">
+            <div class="small">Indicative starting range based only on selected services and quantities</div>
+            <strong id="estimate-value"></strong>
+            <div class="small" style="color:#bfc9c6;margin-top:6px">Not a binding quote. Access, materials and verified site conditions can change the final price.</div>
+          </div>
+          <div class="form-nav"><button type="button" class="btn" data-prev>← Back</button><button type="button" class="btn dark" data-next>Next →</button></div>
+        </section>
+
+        <section class="form-section">
+          <span class="eyebrow">Step 3</span><h2>Timing & materials</h2>
+          <div class="form-grid">
+            <div class="field"><label>Preferred start date</label><input type="date" name="desired_start_date"></div>
+            <div class="field"><label>Hard deadline, if any</label><input type="date" name="hard_deadline"></div>
+            <div class="field"><label>Schedule flexibility</label><select name="flexibility"><option value="FLEXIBLE">Flexible</option><option value="FEW_DAYS">± a few days</option><option value="EXACT">Exact dates matter</option></select></div>
+            <div class="field"><label>Delivery preference</label><select name="delivery_preference"><option value="NO_PREFERENCE">No preference</option><option value="COORDINATED">Complete the whole job in one coordinated sequence</option><option value="PHASED">Phased work is OK</option></select></div>
+            <div class="field full"><label>Materials</label><select name="materials"><option value="UNKNOWN">Not sure yet</option><option value="WERKCREW">Klarwerk supplies materials</option><option value="CUSTOMER">I supply materials</option><option value="MIXED">Mixed</option></select></div>
+          </div>
+          <div class="form-nav"><button type="button" class="btn" data-prev>← Back</button><button type="button" class="btn dark" data-next>Next →</button></div>
+        </section>
+
+        <section class="form-section">
+          <span class="eyebrow">Step 4</span><h2>Anything we should know?</h2>
+          <p class="muted">These details are optional. You do not need to inspect the site like a professional.</p>
+          <div class="field"><label>Known issues</label>
+            <div class="check-grid">
+              <label class="check-card"><input type="checkbox" name="known_issues" value="MOISTURE"><span>Moisture / damp</span></label>
+              <label class="check-card"><input type="checkbox" name="known_issues" value="MOLD"><span>Mold</span></label>
+              <label class="check-card"><input type="checkbox" name="known_issues" value="PLUMBING"><span>Plumbing issue</span></label>
+              <label class="check-card"><input type="checkbox" name="known_issues" value="ELECTRICAL"><span>Electrical issue</span></label>
+            </div>
+          </div>
+          <div class="field" style="margin-top:16px"><label>Anything important about site access?</label><textarea name="access_note" placeholder="Optional: difficult access, no elevator, parking restrictions, narrow stairs..."></textarea></div>
+          <div class="field" style="margin-top:16px"><label>Photos</label><input type="file" name="photos" accept="image/*" multiple><div class="hint">Optional. Photos help us understand the job. We may still need to confirm conditions on site.</div></div>
+          <div class="field" style="margin-top:16px"><label>Additional notes</label><textarea name="additional_notes"></textarea></div>
+          <div class="form-nav"><button type="button" class="btn" data-prev>← Back</button><button type="button" class="btn dark" data-next>Review →</button></div>
+        </section>
+
+        <section class="form-section">
+          <span class="eyebrow">Step 5</span><h2>Review & submit</h2>
+          <div id="review"></div>
+          <label class="check-card" style="margin-top:18px"><input type="checkbox" name="consent" required><span>I agree that Klarwerk may contact me about this job request and process the submitted information for that purpose. *</span></label>
+          <div class="form-nav"><button type="button" class="btn" data-prev>← Back</button><button type="submit" class="btn primary">Submit Job Request</button></div>
+        </section>
+      </form>
+
+      <div id="success" class="success card">
+        <span class="eyebrow">Request created</span>
+        <h2>Thank you.</h2>
+        <p>Your Job Request ID is:</p>
+        <div class="price" id="request-id"></div>
+        <p class="muted">Keep this reference for follow-up.</p>
+        <div id="demo-note" class="notice" style="display:none;text-align:left"><strong>Website v1 demo mode:</strong> this request was saved only in this browser. Set <code>intakeApiUrl</code> and <code>intakeMode: "live"</code> in <code>assets/js/config.js</code> after the canonical M1 website adapter endpoint is ready.</div>
+        <pre id="debug-payload" class="code-box" style="display:none;text-align:left"></pre>
+        <a class="btn dark" href="index.html">Back to Home</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="brand"><span class="brand-mark">K</span><span>Klarwerk Berlin</span></div>
+        <p class="small">Renovation, finishing and field coordination for Berlin & Brandenburg.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <a href="services.html">Services & Pricing</a>
+        <a href="team.html">Our Team</a>
+        <a href="projects.html">Projects</a>
+      </div>
+      <div>
+        <h4>Work with us</h4>
+        <a href="request.html">Request a Job</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <a href="contact.html"><span data-contact="phone">ADD_PHONE_NUMBER</span></a>
+        <a href="contact.html"><span data-contact="email">ADD_EMAIL_ADDRESS</span></a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Klarwerk Berlin · <a href="../index.html" class="powered-by">Powered by WERKcrew</a></span>
+      <span>Renovation and interior finishing in Berlin & Brandenburg.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/config.js"></script>
+<script src="assets/js/catalog.js"></script>
+<script src="assets/js/main.js"></script>
+<script src="assets/js/request.js"></script>
+</body>
+</html>
